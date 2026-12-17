@@ -1,5 +1,4 @@
 # CopyWipe
-
 Aplicativo para Windows que monta, de forma guiada, os comandos de copiar e de excluir pastas. Você escolhe as pastas, o CopyWipe gera o comando pronto e copia para a área de transferência. Basta colar no CMD e apertar Enter.
 
 Criado por SaizStudios.
